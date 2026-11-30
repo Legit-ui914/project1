@@ -1,0 +1,33 @@
+div{
+
+    border:3px solid black;
+    width:70px;
+    height:60px;
+    margin:15px;
+}
+#box1{
+    background-color: hsla(0, 0%, 0%, 0.219);
+    margin-left:30px;
+    box-shadow:7px 3px 2px lab(42.92% 48.27 -90.21);
+}
+#box2{
+    background-color: blue;
+    margin-left:0px;
+    box-shadow:7px 3px 2px lab(77% 19.24 80.32);}
+#box3{
+    background-color: green;
+    margin-left:30px;
+    box-shadow:7px 3px 2px hsl(165, 100%, 50%);}
+    p{
+    font-size:30px;
+    text-shadow:4px 3px 2px hwb(278 0% 0% / 0.986);
+}
+img{
+    height:110px;
+    float:left;
+
+}
+#text{
+    width:1000px;
+    overflow:scroll;
+}
